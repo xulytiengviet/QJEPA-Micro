@@ -1,0 +1,33 @@
+{
+  "schema": "vn-qjepa.upstreams/1",
+  "TinyKk": {
+    "repo": "xulytiengviet/TinyKk",
+    "commit": "0f6b998691527b4c30e11afcdd69ab308190648e"
+  },
+  "ViNano": {
+    "repo": "xulytiengviet/ViNano",
+    "commit": "e21cab62bd13acd5d6561795c8c8fad6beef3547"
+  },
+  "ViPath": {
+    "repo": "xulytiengviet/vipath",
+    "commit": "ee48cc97013fa41b68631a99d3c2d65f073657fe"
+  },
+  "CVNCor": {
+    "repo": "xulytiengviet/cvncor",
+    "commit": "2b25e614a03ce8a772ae9692706c54946c6fac81"
+  },
+  "Vcorplus": {
+    "repo": "xulytiengviet/Vcorplus",
+    "commit": "3396ce719fcc26e56eb238523d07c8bd0659d2ce",
+    "manifest_sha256": "50a66f01521b5384aae5275b1fb32f87d9b7ea3fd5278d2df4f0a38a2d9a0bf5"
+  },
+  "core": {
+    "mapping_sha256": "db5f17e4733d1bdd7ad8fe1adb061c6fb31090cd3a101487a392e5f6fde53503",
+    "sizes": [
+      26,
+      174,
+      8,
+      23363
+    ]
+  }
+}
